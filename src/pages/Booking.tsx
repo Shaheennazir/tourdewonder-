@@ -146,7 +146,7 @@ const Booking = () => {
   };
 
   // WhatsApp number
-  const WHATSAPP_NUMBER = "918491853084";
+  const WHATSAPP_NUMBER = "919797888256";
 
   // Generate WhatsApp message for full form
   const generateFullFormMessage = () => {

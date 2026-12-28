@@ -101,7 +101,7 @@ const RefundPolicies = () => {
               </p>
               <div className="bg-muted p-6 rounded-lg space-y-2">
                 <p><strong>Email:</strong> tourdewonder89@gmail.com</p>
-                <p><strong>Phone:</strong> +91 6006 288256</p>
+                <p><strong>Phone:</strong> +91 97978 88256</p>
                 <p><strong>Address:</strong> Srinagar, Jammu & Kashmir</p>
               </div>
             </div>

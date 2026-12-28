@@ -104,11 +104,11 @@ const Navbar = () => {
 
           <div className="hidden lg:flex items-center gap-3">
             <a
-              href="tel:+916006288256"
+              href="tel:+919797888256"
               className="flex items-center gap-2 text-sm font-medium text-foreground/70 hover:text-foreground transition-colors duration-300"
             >
               <Phone size={14} strokeWidth={1.5} />
-              <span>+91 6006 288256</span>
+              <span>+91 97978 88256</span>
             </a>
             <Link
               to="/booking"
@@ -208,14 +208,14 @@ const Navbar = () => {
 
                 <div className="p-6 space-y-3 border-t border-border/50">
                   <motion.a
-                    href="tel:+916006288256"
+                    href="tel:+919797888256"
                     initial={{ opacity: 0, y: 12 }}
                     animate={{ opacity: 1, y: 0 }}
                     transition={{ duration: 0.35, delay: 0.35, ease: [0.32, 0.72, 0, 1] }}
                     className="flex items-center justify-center gap-2 py-3 text-sm font-medium text-foreground/60 rounded-xl hover:bg-muted/50 transition-colors duration-200"
                   >
                     <Phone size={16} strokeWidth={1.5} />
-                    +91 6006 288256
+                    +91 97978 88256
                   </motion.a>
                   <motion.div
                     initial={{ opacity: 0, y: 12 }}

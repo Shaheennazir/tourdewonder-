@@ -78,24 +78,13 @@ const Footer = () => {
             <ul className="space-y-4">
               <li>
                 <a
-                  href="tel:+916006288256"
+                  href="tel:+919797888256"
                   className="flex items-center gap-3 text-sm text-white/50 hover:text-white transition-colors duration-300 group"
                 >
                   <span className="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center group-hover:bg-white/10 transition-colors duration-300">
                     <Phone size={14} strokeWidth={1.5} className="text-accent" />
                   </span>
-                  +91 6006 288256
-                </a>
-              </li>
-              <li>
-                <a
-                  href="tel:+918491853084"
-                  className="flex items-center gap-3 text-sm text-white/50 hover:text-white transition-colors duration-300 group"
-                >
-                  <span className="w-8 h-8 rounded-full bg-white/5 flex items-center justify-center group-hover:bg-white/10 transition-colors duration-300">
-                    <Phone size={14} strokeWidth={1.5} className="text-accent" />
-                  </span>
-                  +91 84918 53084
+                  +91 97978 88256
                 </a>
               </li>
               <li>
@@ -128,7 +117,7 @@ const Footer = () => {
               Tell us your preferences and we'll craft the perfect Kashmir experience for you.
             </p>
             <a
-              href="tel:+916006288256"
+              href="tel:+919797888256"
               className="group inline-flex items-center gap-2 text-sm font-medium text-white/70 hover:text-white transition-colors duration-300"
             >
               Call us now
